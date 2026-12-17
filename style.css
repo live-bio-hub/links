@@ -241,15 +241,15 @@ body {
 }
 
 .btn-service.tirikchilik {
-  background: linear-gradient(135deg, #16a34a, #15803d);
+  background: linear-gradient(135deg, #43c237, #32aa32);
 }
 
 .btn-service.idonate {
-  background: linear-gradient(135deg, #ea580c, #c2410c);
+  background: linear-gradient(135deg, #28af70, #15b874);
 }
 
 .btn-service.donationalerts {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #31c9af, #08aa9d);
 }
 
 .social-card.uc-service {
@@ -282,7 +282,7 @@ body {
 /* Liquipedia kartochkasi */
 .social-card.liquipedia {
   margin-top: -8px;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
   border-color: rgba(56, 189, 248, 0.35);
   background: linear-gradient(135deg, rgba(14, 165, 233, 0.14), rgba(30, 41, 59, 0.9));
 }
@@ -303,14 +303,14 @@ body {
 
 /* Boosty donat tugmasi */
 .btn-service.boosty {
-  background: linear-gradient(135deg, #f15f2c, #d9480f);
+  background: linear-gradient(135deg, #2d93bb, #0f99d9);
   color: #ffffff;
 }
 
 /* Discord kartochkasi */
 .social-card.discord {
   margin-top: -8px;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
   border-color: rgba(129, 140, 248, 0.35);
   background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(30, 41, 59, 0.9));
 }
@@ -327,4 +327,213 @@ body {
 .discord-badge {
   background: rgba(99, 102, 241, 0.18);
   color: #a5b4fc;
+}
+
+/* YouTube to'liq enli kartochka */
+.social-card.youtube {
+  margin-top: 0;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, rgba(255, 0, 0, 0.16), rgba(255, 255, 255, 0.06));
+  border: 1px solid rgba(255, 0, 0, 0.35);
+}
+
+.social-card.youtube:hover {
+  border-color: rgba(255, 0, 0, 0.65);
+  background: linear-gradient(135deg, rgba(255, 0, 0, 0.24), rgba(255, 255, 255, 0.09));
+}
+
+.social-card.youtube .social-icon {
+  color: #ff0000;
+}
+
+.youtube-badge {
+  background: rgba(255, 0, 0, 0.18);
+  border: 1px solid rgba(255, 0, 0, 0.45);
+  color: #ff9999;
+}
+
+/* Hamma yonma-yon kartochkalar bir xil razmerda bo'lishi uchun */
+.links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.links .social-card {
+  width: 100%;
+  height: 100%;
+  min-height: 62px;
+  padding: 10px 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.links .social-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+/* Matnlar kichikroq va badge bilan to'qnashmaydi */
+.links .social-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.links .social-name {
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}
+
+.links .social-sub {
+  font-size: 10px;
+  line-height: 1.25;
+  white-space: normal;
+  display: block;
+  opacity: 0.85;
+}
+
+/* PRO INFO, SERVER, KANAL yorliqlari ixcham bo'ladi */
+.links .service-badge {
+  font-size: 8px;
+  padding: 3px 6px;
+  flex-shrink: 0;
+  margin-left: auto;
+  white-space: nowrap;
+  letter-spacing: 0.3px;
+}
+
+/* Telefon ekranlari uchun yanada ixcham moslashtirish */
+@media (max-width: 480px) {
+  .links {
+    gap: 8px;
+  }
+
+  .links .social-card {
+    min-height: 58px;
+    padding: 8px 8px;
+    gap: 6px;
+  }
+
+  .links .social-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .links .social-name {
+    font-size: 11.5px;
+  }
+
+  .links .social-sub {
+    font-size: 9px;
+  }
+
+  .links .service-badge {
+    font-size: 7.5px;
+    padding: 2px 4px;
+  }
+}
+
+/* Barcha kartochkalar orasidagi masofani bir xil qilish */
+.links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  align-items: stretch;
+}
+
+.links .social-card {
+  margin: 0 !important;
+  height: 100%;
+  min-height: 68px;
+}
+
+@media (max-width: 480px) {
+  .links {
+    gap: 10px;
+  }
+
+  .links .social-card {
+    min-height: 60px;
+  }
+}
+/* Donat tugmalarini skromniy uslubda yashil-firuza-moviy ranglarga moslash */
+.donate-grid .btn-service {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(8px);
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+/* 1. Tirikchilik / Taps — mayin yashil */
+.donate-grid .tirikchilik {
+  background: linear-gradient(135deg, rgba(67, 194, 39, 0.22), rgba(54, 184, 44, 0.08)) !important;
+  border-color: rgba(67, 194, 39, 0.36) !important;
+}
+
+/* 2. iDonate — mayin zumrad yashil */
+.donate-grid .idonate {
+  background: linear-gradient(135deg, rgba(39, 185, 107, 0.22), rgba(32, 180, 124, 0.08)) !important;
+  border-color: rgba(39, 185, 107, 0.36) !important;
+}
+
+/* 3. DonationAlerts — mayin firuza */
+.donate-grid .donationalerts {
+  background: linear-gradient(135deg, rgba(23, 184, 156, 0.22), rgba(18, 178, 174, 0.08)) !important;
+  border-color: rgba(23, 184, 156, 0.36) !important;
+}
+
+/* 4. Boosty — mayin moviy */
+.donate-grid .boosty {
+  background: linear-gradient(135deg, rgba(20, 159, 214, 0.22), rgba(21, 151, 224, 0.08)) !important;
+  border-color: rgba(20, 159, 214, 0.36) !important;
+}
+
+.donate-grid .btn-service:hover {
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  transform: translateY(-1px);
+}
+
+/* Karta raqamini nusxalash tugmasi — skromniy yashil-firuza-moviy uslub */
+#copyBtn,
+.btn.btn-copy {
+  background: linear-gradient(135deg, rgba(23, 184, 156, 0.22), rgba(20, 159, 214, 0.14)) !important;
+  border: 1px solid rgba(23, 184, 156, 0.36) !important;
+  color: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(8px);
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+#copyBtn:hover,
+.btn.btn-copy:hover {
+  background: linear-gradient(135deg, rgba(39, 185, 107, 0.28), rgba(20, 159, 214, 0.20)) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  transform: translateY(-1px);
+}
+
+.feedback-note {
+  margin-top: 20px;
+  margin-bottom: 4px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.feedback-link {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.feedback-link:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
 }
